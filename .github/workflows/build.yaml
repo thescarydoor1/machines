@@ -37,12 +37,12 @@ jobs:
       fail-fast: false
       matrix:
         include:
-        - os: ubuntu-22.04
+        - os: self-hosted
           build-type: Release
           upload-data-pack: true
           tests: true
 
-        - os: ubuntu-22.04
+        - os: self-hosted
           toolchain: mingw64
           build-type: Release
           package: true
